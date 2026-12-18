@@ -8,7 +8,7 @@ AI for everyday independence.
 
 🏆 **Crowd Favorite | Agent Loop Agent Fair | Chicago | December 15, 2026**
 
-[Explore the landing page and interactive example](https://meet-clari.nxrobles.chatgpt.site/) · [Connect with Ximena](https://www.linkedin.com/in/ximena-robles-na/)
+[Explore the landing page and interactive example](https://xrobles.github.io/clari/) · [Connect with Ximena](https://www.linkedin.com/in/ximena-robles-na/)
 
 ## How Clari started
 
