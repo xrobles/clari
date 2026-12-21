@@ -8,7 +8,7 @@ AI for everyday independence.
 
 🏆 **Crowd Favorite | Agent Loop Agent Fair | Chicago | December 15, 2026**
 
-[Explore the landing page and interactive example](https://xrobles.github.io/clari/) · [Connect with Ximena](https://www.linkedin.com/in/ximena-robles-na/)
+[Explore the landing page and interactive example](https://xrobles.github.io/clari/) · [Technical overview](https://xrobles.github.io/clari/technical.html) · [Try Clari](https://meetclari.app/) · [Connect with Ximena](https://www.linkedin.com/in/ximena-robles-na/)
 
 ## How Clari started
 
@@ -20,11 +20,11 @@ My first version required her to type and read. Her feedback was clear: it took 
 
 ## What Clari does
 
-Clari is an AI assistant designed to help Spanish speaking individuals understand important letters written in English.
+Clari is an AI application that helps people understand complex letters, bills and official documents in simple English and Spanish. It was inspired by the needs of Spanish speaking families and older adults, and also helps anyone who finds unfamiliar terminology or complex information difficult to understand.
 
-1. **Take a picture.** Capture the letter with a phone.
-2. **Understand it.** Receive a simple explanation in Spanish, including the key information, relevant deadlines and what the letter is asking you to do.
-3. **Talk with Clari.** Listen to the explanation and ask questions through voice interaction.
+1. **Take or upload a photo.** Capture a document or choose images already on your phone. Review up to six pages and cover sensitive details if needed.
+2. **Understand it.** Receive a simple explanation in English or Spanish, including key information, important dates and possible next steps.
+3. **Talk with Clari.** Listen again or ask questions by voice or text. Ask for simpler words or everyday examples.
 
 Clari is not just about translating words. It is about helping people understand what the information means for them.
 
@@ -34,7 +34,10 @@ Clari is not just about translating words. It is about helping people understand
 - Voice explanations for people who prefer listening to reading.
 - Clear information in everyday language.
 - Follow up questions without requiring users to know how to write an AI prompt.
-- A focus on accessibility, speed and independence.
+- A focus on accessibility and independence.
+- Optional manual masking of sensitive details before analysis.
+- Warnings about potential scam indicators, with encouragement to verify suspicious requests.
+- A bilingual step-by-step Help guide with prerecorded audio.
 
 <img src="notice-letter.webp" alt="Fictional example of a letter that Clari can help explain" width="350">
 
@@ -52,28 +55,11 @@ The conversations also revealed opportunities beyond language barriers: helping 
 
 ## Technical overview
 
-| Component | Current scope |
-| --- | --- |
-| Public landing page | HTML, CSS and JavaScript with a bilingual interface and illustrative demo |
-| Application | Mobile friendly prototype hosted separately on Replit |
-| AI capabilities | Document interpretation, explanations and conversational voice interaction |
-| Current language focus | English letters explained in Spanish |
+Explore the [technical overview](https://xrobles.github.io/clari/technical.html) for the conceptual architecture, document and voice workflows, technology stack, and engineering decisions.
 
-This repository contains the public landing page, its visual assets and project documentation. It does not contain the Replit application source code, credentials or API keys.
+The public repository contains the landing page, visual assets and public project information. Clari's application implementation is maintained separately.
 
-A more detailed architecture and verified technology stack will be documented separately.
-
-## What is next
-
-The Agent Fair feedback and initial user testing highlighted several opportunities to explore:
-
-- Automatic protection of personal information before AI processing.
-- Additional languages.
-- Support for emails and digital documents.
-- Detection of potentially suspicious correspondence.
-- Further testing with seniors and Spanish speaking communities.
-
-These are future improvements, not features currently guaranteed by the prototype. During testing, use fictional letters or cover sensitive personal information before submitting a document.
+AI can make mistakes. Possible scam warnings are not proof of fraud. Cover sensitive information you do not need to share, and verify important details with the original sender.
 
 ## About the creator
 
@@ -82,3 +68,5 @@ These are future improvements, not features currently guaranteed by the prototyp
 Clari is a project inspired by a real problem and designed around the people who need AI to be accessible, practical and easy to use.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/ximena-robles-na/)
+
+© 2026 Ximena Robles. All rights reserved.
